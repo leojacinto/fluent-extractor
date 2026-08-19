@@ -1,5 +1,7 @@
 # fluent-extractor.mjs
 
+Test in your sub-prod instance first, as with any build.
+
 Command-line based batch automation of extracting Fluent code across scoped apps/instances, with automatic recovery when conversion breaks and a secret/host scan gate before anything pushes to git.
 
 If you're doing one app by hand, use ServiceNow IDE. If you're doing many, check this out.
